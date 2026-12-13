@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "The game needs no host APIs; this grants only Tauri's core defaults.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

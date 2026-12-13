@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<link rel="icon" href="/favicon.png" type="image/png" />
+<title>SOL ADVENT</title>
+</head>
+<body>
+  <!-- The 3D view. Everything else is DOM stacked on top of it. -->
+  <canvas id="view"></canvas>
+
+  <!-- Analog-horror overlay: scanlines + vignette, drawn over the whole app. -->
+  <div id="crt" aria-hidden="true"></div>
+
+  <div id="ui">
+    <!-- Reticle + interaction prompt, visible only while exploring. -->
+    <div id="reticle" hidden></div>
+    <div id="prompt" hidden><span class="key">E</span><span class="label"></span></div>
+
+    <!-- Narrative titles: black card with centred text (N001, N002, N018 ...). -->
+    <div id="titles" class="screen" hidden><div class="title-text"></div></div>
+
+    <!-- Visual-novel panel: portrait, speaker, line, Next. -->
+    <div id="vn" class="screen" hidden>
+      <div class="vn-portrait"></div>
+      <div class="vn-box">
+        <div class="vn-name"></div>
+        <div class="vn-line"></div>
+        <div class="vn-next"></div>
+      </div>
+    </div>
+
+    <!-- Full-screen menus (title screen, deck builder, collection, results). -->
+    <div id="modal" class="screen" hidden></div>
+
+    <!-- Media viewer: one panel, three skins (TV, newspaper, BBS). -->
+    <div id="media" class="screen" hidden>
+      <div class="md-frame">
+        <div class="md-head"><span class="md-title"></span></div>
+        <div class="md-body"></div>
+        <div class="md-foot"><span class="md-next"></span><button type="button" class="md-close" hidden></button></div>
+        <div class="md-flash" hidden></div>
+        <div class="md-white" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <!-- Card-match HUD drawn over the 3D table. -->
+    <div id="match-hud" hidden>
+      <div class="mh-top">
+        <div class="mh-side mh-opponent"><span class="mh-name"></span><span class="mh-wins"></span></div>
+        <div class="mh-phase">
+          <span class="mh-phase-head"><i class="mh-phase-icon" aria-hidden="true"></i><span class="mh-phase-name"></span></span>
+          <span class="mh-phase-dots"></span>
+        </div>
+        <div class="mh-side mh-player"><span class="mh-name"></span><span class="mh-wins"></span></div>
+      </div>
+      <div class="mh-flash" aria-hidden="true"><i class="mh-flash-icon"></i></div>
+      <div class="mh-banner"></div>
+      <div class="mh-hint"></div>
+    </div>
+
+    <div id="toast" hidden></div>
+  </div>
+
+  <!-- Loading plate. Outside #ui and above the black fade, because it has to be
+       readable during exactly the transitions that hide everything else. -->
+  <div id="loading" hidden aria-live="polite"></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

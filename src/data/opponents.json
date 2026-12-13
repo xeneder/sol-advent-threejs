@@ -1,0 +1,107 @@
+[
+ {
+  "id": "O01",
+  "name": {
+   "ru": "Привратник",
+   "en": "Gatekeeper"
+  },
+  "segment": "Ночь 1",
+  "script": [
+   "C05",
+   "C02",
+   "C03"
+  ],
+  "expectedScores": [
+   2,
+   5,
+   5
+  ],
+  "reward": [
+   "C07"
+  ]
+ },
+ {
+  "id": "O02",
+  "name": {
+   "ru": "Архивист",
+   "en": "Archivist"
+  },
+  "segment": "Ночь 2",
+  "script": [
+   "C01",
+   "C05",
+   "C06"
+  ],
+  "expectedScores": [
+   5,
+   4,
+   6
+  ],
+  "reward": [
+   "C08"
+  ]
+ },
+ {
+  "id": "O03",
+  "name": {
+   "ru": "Счётчик",
+   "en": "Counter"
+  },
+  "segment": "Ночь 2",
+  "script": [
+   "C07",
+   "C02",
+   "C03"
+  ],
+  "expectedScores": [
+   5,
+   5,
+   5
+  ],
+  "reward": [
+   "C09"
+  ]
+ },
+ {
+  "id": "O04",
+  "name": {
+   "ru": "Отступница",
+   "en": "Apostate"
+  },
+  "segment": "Ночь 2",
+  "script": [
+   "C04",
+   "C11",
+   "C03"
+  ],
+  "expectedScores": [
+   6,
+   6,
+   5
+  ],
+  "reward": [
+   "C10",
+   "C11",
+   "C12"
+  ]
+ },
+ {
+  "id": "O05",
+  "name": {
+   "ru": "Дилер",
+   "en": "Dealer"
+  },
+  "segment": "Ночь 3",
+  "script": [
+   "C07",
+   "C02",
+   "C06"
+  ],
+  "expectedScores": [
+   5,
+   5,
+   6
+  ],
+  "reward": []
+ }
+]

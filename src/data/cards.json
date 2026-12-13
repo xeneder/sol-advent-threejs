@@ -1,0 +1,182 @@
+[
+ {
+  "id": "C01",
+  "art": "ash-moth",
+  "power": 3,
+  "affinity": "dawn",
+  "role": "Базовая",
+  "name": {
+   "ru": "Пепельная моль",
+   "en": "Ash Moth"
+  },
+  "flavor": {
+   "ru": "Моль с обугленными крыльями кружит вокруг выключенной лампы.",
+   "en": "A moth with charred wings circles an unlit lamp."
+  }
+ },
+ {
+  "id": "C02",
+  "art": "cinder-hound",
+  "power": 3,
+  "affinity": "zenith",
+  "role": "Базовая",
+  "name": {
+   "ru": "Угольный пёс",
+   "en": "Cinder Hound"
+  },
+  "flavor": {
+   "ru": "Он всегда идёт туда, где тень короче всего.",
+   "en": "It always walks where the shadow is shortest."
+  }
+ },
+ {
+  "id": "C03",
+  "art": "salt-widow",
+  "power": 3,
+  "affinity": "dusk",
+  "role": "Базовая",
+  "name": {
+   "ru": "Соляная вдова",
+   "en": "Salt Widow"
+  },
+  "flavor": {
+   "ru": "Её лицо белее соли на пересохшем берегу.",
+   "en": "Her face is whiter than salt on the dried shore."
+  }
+ },
+ {
+  "id": "C04",
+  "art": "brass-pilgrim",
+  "power": 4,
+  "affinity": "dawn",
+  "role": "Сильная",
+  "name": {
+   "ru": "Латунный паломник",
+   "en": "Brass Pilgrim"
+  },
+  "flavor": {
+   "ru": "На рассвете он поворачивает маску к востоку. Никто не видел, что под ней.",
+   "en": "At dawn he turns his mask east. No one has seen what is beneath it."
+  }
+ },
+ {
+  "id": "C05",
+  "art": "sunmask-child",
+  "power": 2,
+  "affinity": "zenith",
+  "role": "Базовая",
+  "name": {
+   "ru": "Ребёнок солнечной маски",
+   "en": "Sunmask Child"
+  },
+  "flavor": {
+   "ru": "Маска велика ему на два размера и всё равно не снимается.",
+   "en": "The mask is two sizes too large and still will not come off."
+  }
+ },
+ {
+  "id": "C06",
+  "art": "tideborne-choir",
+  "power": 4,
+  "affinity": "dusk",
+  "role": "Сильная",
+  "name": {
+   "ru": "Приливный хор",
+   "en": "Tideborne Choir"
+  },
+  "flavor": {
+   "ru": "Они поют только когда вода тёплая, как кровь.",
+   "en": "They sing only when the water is warm as blood."
+  }
+ },
+ {
+  "id": "C07",
+  "art": "eight-ray-deacon",
+  "power": 3,
+  "affinity": "dawn",
+  "role": "Базовая",
+  "name": {
+   "ru": "Диакон восьми лучей",
+   "en": "Eight-Ray Deacon"
+  },
+  "flavor": {
+   "ru": "Восемь лучей. Девятый всегда дорисовывает наблюдатель.",
+   "en": "Eight rays. The observer always draws the ninth."
+  }
+ },
+ {
+  "id": "C08",
+  "art": "first-witness",
+  "power": 3,
+  "affinity": "dawn",
+  "role": "Ключевая",
+  "name": {
+   "ru": "Первый свидетель",
+   "en": "First Witness"
+  },
+  "flavor": {
+   "ru": "A-03: «Мы увидели его прежде, чем научились на него смотреть».",
+   "en": "A-03: \"We saw it before we learned how to look at it.\""
+  }
+ },
+ {
+  "id": "C09",
+  "art": "noon-counter",
+  "power": 3,
+  "affinity": "zenith",
+  "role": "Ключевая",
+  "name": {
+   "ru": "Счётчик полудня",
+   "en": "Noon Counter"
+  },
+  "flavor": {
+   "ru": "Он не молится. Он складывает результаты.",
+   "en": "He does not pray. He adds the results."
+  }
+ },
+ {
+  "id": "C10",
+  "art": "last-shade",
+  "power": 4,
+  "affinity": "dusk",
+  "role": "Ключевая",
+  "name": {
+   "ru": "Последняя тень",
+   "en": "Last Shade"
+  },
+  "flavor": {
+   "ru": "Последняя тень исчезает не в полдень.",
+   "en": "The last shadow does not disappear at noon."
+  }
+ },
+ {
+  "id": "C11",
+  "art": "folded-man",
+  "power": 4,
+  "affinity": "zenith",
+  "role": "Сильная",
+  "name": {
+   "ru": "Сложенный человек",
+   "en": "Folded Man"
+  },
+  "flavor": {
+   "ru": "Если развернуть его полностью, края не совпадут с комнатой.",
+   "en": "If unfolded completely, his edges will not match the room."
+  }
+ },
+ {
+  "id": "C12",
+  "art": "black-meridian",
+  "power": 5,
+  "affinity": "dusk",
+  "role": "Сильная",
+  "name": {
+   "ru": "Чёрный меридиан",
+   "en": "Black Meridian"
+  },
+  "flavor": {
+   "ru": "Линия проходит через Солнце, но не через небо.",
+   "en": "The line passes through the Sun, but not through the sky."
+  }
+ }
+]
